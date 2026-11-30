@@ -4,6 +4,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0f1115">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <title>Moo's Personal</title>
 <style>
 :root{--bg:#0f1115;--card:#1a1d24;--txt:#e8e8e8;--acc:#3b82f6;--mut:#888}
@@ -171,4 +172,5 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden)renderTask
 renderLinks();
 const af=document.getElementById("addForm"),at=document.getElementById("addToggle");
 at.onclick=()=>{const open=af.style.display==="none";af.style.display=open?"":"none";at.textContent=open?"× Close":"+ Add";if(open)nn.focus()};
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
 </script></body></html>
